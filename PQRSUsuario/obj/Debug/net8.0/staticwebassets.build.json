@@ -1,0 +1,537 @@
+{
+  "Version": 1,
+  "Hash": "H3vMSc7Qql5su6pB53lnC+bMuvarNFlLRYVhPMLCCdE=",
+  "Source": "PQRSUsuario",
+  "BasePath": "_content/PQRSUsuario",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PQRSUsuario\\wwwroot",
+      "Source": "PQRSUsuario",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\",
+      "BasePath": "_content/PQRSUsuario",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\css\\styles.css",
+      "SourceId": "PQRSUsuario",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\",
+      "BasePath": "_content/PQRSUsuario",
+      "RelativePath": "assets/css/styles#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "f2e375n5tr",
+      "Integrity": "CUuqz2+M5Un9T/0uFHgCmkV378dmK4A96by+VTdWd4k=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\css\\styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\Images\\Imagen inicio.png",
+      "SourceId": "PQRSUsuario",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\",
+      "BasePath": "_content/PQRSUsuario",
+      "RelativePath": "assets/Images/Imagen inicio#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "sljm5adxl9",
+      "Integrity": "QFaSyI9uvniuWZi9SsyY+w7Ag9wHI43c2PonbDSP1Oo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\Images\\Imagen inicio.png"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\js\\app.js",
+      "SourceId": "PQRSUsuario",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\",
+      "BasePath": "_content/PQRSUsuario",
+      "RelativePath": "assets/js/app#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "k1zfrc0o0j",
+      "Integrity": "KArxhyt0Xq5k3AUh1APeox2ya9C3z5hCjCLJR8Ralok=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\js\\app.js"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\scss\\styles.scss",
+      "SourceId": "PQRSUsuario",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\",
+      "BasePath": "_content/PQRSUsuario",
+      "RelativePath": "assets/scss/styles#[.{fingerprint}]?.scss",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "f4eg6vcor2",
+      "Integrity": "gfKCK3ve9pT7a5JCWiGGHQLnkaSu02rY+WySxYw0e0Y=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\scss\\styles.scss"
+    },
+    {
+      "Identity": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\index.html",
+      "SourceId": "PQRSUsuario",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\",
+      "BasePath": "_content/PQRSUsuario",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0bv09z8smx",
+      "Integrity": "hMwylGM2E//PN/a2lzLpXXRC4s9pBrGvkfm3HXpWs/I=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "assets/css/styles.css",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\css\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19321"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CUuqz2+M5Un9T/0uFHgCmkV378dmK4A96by+VTdWd4k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Jul 2026 08:23:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CUuqz2+M5Un9T/0uFHgCmkV378dmK4A96by+VTdWd4k="
+        }
+      ]
+    },
+    {
+      "Route": "assets/css/styles.f2e375n5tr.css",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\css\\styles.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "19321"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CUuqz2+M5Un9T/0uFHgCmkV378dmK4A96by+VTdWd4k=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Jul 2026 08:23:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "f2e375n5tr"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/css/styles.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CUuqz2+M5Un9T/0uFHgCmkV378dmK4A96by+VTdWd4k="
+        }
+      ]
+    },
+    {
+      "Route": "assets/Images/Imagen inicio.png",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\Images\\Imagen inicio.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1025434"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QFaSyI9uvniuWZi9SsyY+w7Ag9wHI43c2PonbDSP1Oo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jul 2026 21:15:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-QFaSyI9uvniuWZi9SsyY+w7Ag9wHI43c2PonbDSP1Oo="
+        }
+      ]
+    },
+    {
+      "Route": "assets/Images/Imagen inicio.sljm5adxl9.png",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\Images\\Imagen inicio.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1025434"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"QFaSyI9uvniuWZi9SsyY+w7Ag9wHI43c2PonbDSP1Oo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jul 2026 21:15:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "sljm5adxl9"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/Images/Imagen inicio.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-QFaSyI9uvniuWZi9SsyY+w7Ag9wHI43c2PonbDSP1Oo="
+        }
+      ]
+    },
+    {
+      "Route": "assets/js/app.js",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\js\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15314"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KArxhyt0Xq5k3AUh1APeox2ya9C3z5hCjCLJR8Ralok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Jul 2026 08:25:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KArxhyt0Xq5k3AUh1APeox2ya9C3z5hCjCLJR8Ralok="
+        }
+      ]
+    },
+    {
+      "Route": "assets/js/app.k1zfrc0o0j.js",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\js\\app.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15314"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KArxhyt0Xq5k3AUh1APeox2ya9C3z5hCjCLJR8Ralok=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Jul 2026 08:25:11 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "k1zfrc0o0j"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/js/app.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KArxhyt0Xq5k3AUh1APeox2ya9C3z5hCjCLJR8Ralok="
+        }
+      ]
+    },
+    {
+      "Route": "assets/scss/styles.f4eg6vcor2.scss",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\scss\\styles.scss",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17064"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gfKCK3ve9pT7a5JCWiGGHQLnkaSu02rY+WySxYw0e0Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jul 2026 20:42:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "f4eg6vcor2"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/scss/styles.scss"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gfKCK3ve9pT7a5JCWiGGHQLnkaSu02rY+WySxYw0e0Y="
+        }
+      ]
+    },
+    {
+      "Route": "assets/scss/styles.scss",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\assets\\scss\\styles.scss",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17064"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/octet-stream"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gfKCK3ve9pT7a5JCWiGGHQLnkaSu02rY+WySxYw0e0Y=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 20 Jul 2026 20:42:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gfKCK3ve9pT7a5JCWiGGHQLnkaSu02rY+WySxYw0e0Y="
+        }
+      ]
+    },
+    {
+      "Route": "index.0bv09z8smx.html",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14766"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hMwylGM2E//PN/a2lzLpXXRC4s9pBrGvkfm3HXpWs/I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Jul 2026 08:23:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0bv09z8smx"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-hMwylGM2E//PN/a2lzLpXXRC4s9pBrGvkfm3HXpWs/I="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\User\\Downloads\\PQRS-main\\PQRSUsuario\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "14766"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"hMwylGM2E//PN/a2lzLpXXRC4s9pBrGvkfm3HXpWs/I=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 21 Jul 2026 08:23:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-hMwylGM2E//PN/a2lzLpXXRC4s9pBrGvkfm3HXpWs/I="
+        }
+      ]
+    }
+  ]
+}

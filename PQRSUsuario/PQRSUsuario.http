@@ -1,0 +1,6 @@
+@PQRSUsuario_HostAddress = http://localhost:5147
+
+GET {{PQRSUsuario_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F3D6E">
+  <title>PQRS | Sistema de Gestión</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container navigation">
+      <a class="brand" href="#inicio" aria-label="Inicio de PQRS">
+        <svg class="brand-logo" viewBox="0 0 42 42" aria-hidden="true"><path d="M10 6h10v11H10zM22 15h10v10H22zM10 27h10v9H10z" fill="#1f6ed4"/><path d="M23 5h9v8h-9zM22 27h10v9H22z" fill="#7db1f3"/><circle cx="16" cy="11" r="2" fill="white"/><circle cx="27" cy="20" r="2" fill="white"/></svg>
+        <span><strong>PQRS</strong><small>Sistema de Gestión</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a><a href="#que-es">¿Qué es PQRS?</a><a href="#seguimiento">Consultar PQRS</a><a href="#radicar">Crear PQRS</a><a href="#preguntas">Preguntas Frecuentes</a><a href="#contacto">Contacto</a>
+      </nav>
+      <button class="login-button" id="loginButton" type="button">Iniciar sesión</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="welcome-label">BIENVENIDO</p>
+        <h1>Sistema de Gestión<br>de <span>PQRS</span></h1>
+        <p>Radique, consulte y haga seguimiento a sus peticiones, quejas, reclamos, sugerencias y felicitaciones de manera rápida, segura y transparente.</p>
+        <div class="hero-actions"><button class="btn btn-primary" data-go="radicar" type="button"><span class="button-icon"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M12 12.5v5M9.5 15h5"/></svg></span> Radicar PQRS</button><a class="btn btn-outline" href="#seguimiento"><span class="search-icon">⌕</span> Consultar PQRS</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustración de una estudiante consultando el seguimiento de su PQRS">
+        <img src="assets/Images/Imagen%20inicio.png" alt="Ilustración de una estudiante consultando el seguimiento de su PQRS" style="width: 100%; height: auto; display: block;">
+      </div>
+    </section>
+
+    <section class="container feature-grid" aria-label="Acciones rápidas">
+      <button class="feature-card" data-go="radicar" type="button"><span class="feature-icon blue"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M12 12.5v5M9.5 15h5"/></svg></span><h2>Radicar PQRS</h2><p>Diligencie el formulario y envíe su solicitud.</p></button>
+      <a href="#seguimiento" class="feature-card"><span class="feature-icon green"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><h2>Consultar estado</h2><p>Consulte el estado de su PQRS con el número de radicado.</p></a>
+      <button class="feature-card" data-go="register" type="button"><span class="feature-icon purple"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M18 8v5M15.5 10.5h5"/></svg></span><h2>Registrarse</h2><p>Cree su cuenta para realizar seguimiento y recibir notificaciones.</p></button>
+      <a href="#preguntas" class="feature-card"><span class="feature-icon orange"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .8-1 1.7"/><path d="M12 16.5v.01"/></svg></span><h2>Ayuda</h2><p>Encuentre respuestas a sus dudas o contáctenos.</p></a>
+    </section>
+
+    <section id="que-es" class="info-section"><div class="container"><h2>¿Qué es una PQRS?</h2><p>Es el canal mediante el cual la comunidad universitaria puede presentar peticiones, quejas, reclamos, sugerencias y reconocimientos.</p></div></section>
+
+    <section id="seguimiento" class="tracking-section"><div class="container"><div class="section-title"><p>CONSULTAR PQRS</p><h2>Seguimiento de su solicitud</h2></div><div class="tracking-card"><label for="codigoRadicado">Código de radicado</label><div class="search-control"><input id="codigoRadicado" placeholder="Ej. 1144-26-15"><button id="consultBtn" type="button" aria-label="Consultar">⌕</button></div><div id="consultAlert" class="alert" hidden role="status"></div><article id="result" class="result" hidden><div class="result-header"><div><small>RADICADO</small><strong id="rCodigo">—</strong></div><span id="rEstado" class="status-badge">—</span></div><dl><div><dt>Tipo</dt><dd id="rTipo">—</dd></div><div><dt>Ciudad</dt><dd id="rCiudad">—</dd></div><div><dt>Asunto</dt><dd id="rAsunto">—</dd></div><div><dt>Descripción</dt><dd id="rDescripcion">—</dd></div><div><dt>Respuesta final</dt><dd id="rRespuesta">—</dd></div></dl></article></div></div></section>
+  </main>
+  <section class="portal-view" id="authView" hidden>
+    <div class="auth-shell">
+      <button class="close-view" data-go="home" type="button" aria-label="Volver al inicio">×</button>
+      <div class="auth-panel login-panel" id="loginPanel"><a class="brand" href="#inicio"><svg class="brand-logo" viewBox="0 0 42 42" aria-hidden="true"><path d="M10 6h10v11H10zM22 15h10v10H22zM10 27h10v9H10z" fill="#1f6ed4"/><path d="M23 5h9v8h-9zM22 27h10v9H22z" fill="#7db1f3"/></svg><span><strong>PQRS</strong><small>Sistema de Gestión</small></span></a><h1>Iniciar sesión</h1><form id="loginForm" class="auth-form"><label>Correo electrónico<input id="loginEmail" type="email" placeholder="ejemplo@correo.com" required></label><label>Contraseña<input type="password" placeholder="••••••••" required></label><div class="auth-options"><label><input type="checkbox"> Recordarme</label><button type="button">¿Olvidaste tu contraseña?</button></div><button class="btn btn-primary" type="submit">Iniciar sesión</button></form><p class="auth-switch">¿No tienes cuenta? <button data-go="register" type="button">Regístrate aquí</button></p></div>
+      <div class="auth-panel register-panel" id="accountPanel" hidden><h1>Crear cuenta</h1><form id="accountForm" class="auth-form form-grid"><label>Tipo de documento<select><option>Cédula de ciudadanía</option><option>Tarjeta de identidad</option></select></label><label>Número de documento<input id="accountDocument" type="number" placeholder="123456789" required></label><label class="full-field">Nombre completo<input id="accountName" placeholder="Juan Pérez Gómez" required></label><label class="full-field">Correo electrónico<input id="accountEmail" type="email" placeholder="juanperez@gmail.com" required></label><label>Ciudad<select><option>Medellín</option><option>Bogotá</option><option>Cali</option></select></label><label>Contraseña<input type="password" placeholder="••••••••" required></label><label class="terms full-field"><input type="checkbox" required> Acepto <a href="#">términos y condiciones</a></label><button class="btn btn-primary full-field" type="submit">Registrarme</button></form><p class="auth-switch">¿Ya tienes cuenta? <button data-go="login" type="button">Inicia sesión</button></p></div>
+    </div>
+  </section>
+  <section class="portal-view" id="radicarView" hidden>
+    <div class="radicar-shell"><button class="close-view" data-go="home" type="button" aria-label="Volver al inicio">×</button><div class="radicar-card"><div class="radicar-heading"><h1>Radicar PQRS</h1><ol id="radicarSteps"><li class="active" data-step="1"><b>1</b> Información</li><li data-step="2"><b>2</b> Detalles</li><li data-step="3"><b>3</b> Confirmación</li></ol></div><form id="registerForm" novalidate><div class="radicar-grid"><div>
+      <div class="radicar-step" data-step="1">
+        <label>Tipo de PQRS<input id="tipoPQRS" list="tiposPQRS" placeholder="Petición" required><datalist id="tiposPQRS"><option value="Petición"><option value="Queja"><option value="Reclamo"><option value="Sugerencia"><option value="Felicitación"></datalist></label>
+        <label>Asunto<input id="asunto" maxlength="160" placeholder="Solicitud de información sobre trámite" required><small><span id="subjectCount">0</span>/160</small></label>
+        <label>Ciudad<input id="ciudad" placeholder="Medellín" required></label>
+      </div>
+      <div class="radicar-step" data-step="2" hidden>
+        <label>Descripción<textarea id="descripcion" maxlength="1500" rows="7" placeholder="Describa los detalles de su solicitud."></textarea><small><span id="descriptionCount">0</span>/1500</small></label>
+      </div>
+      <div class="radicar-step" data-step="3" hidden>
+        <div class="radicar-summary"><p class="radicar-summary-title">Revisa la información antes de enviar tu solicitud.</p><dl>
+          <div><dt>Tipo de PQRS</dt><dd id="summaryTipo">—</dd></div>
+          <div><dt>Ciudad</dt><dd id="summaryCiudad">—</dd></div>
+          <div><dt>Asunto</dt><dd id="summaryAsunto">—</dd></div>
+          <div><dt>Descripción</dt><dd id="summaryDescripcion">—</dd></div>
+        </dl></div>
+      </div>
+      <input id="solicitanteId" type="hidden" value="1">
+    </div><div class="clipboard-illustration" aria-hidden="true">▣<span>✓</span></div></div><div class="form-actions"><button class="btn btn-outline" id="registerBackBtn" type="button" hidden>Atrás</button><button class="btn btn-primary" id="registerNextBtn" type="button">Continuar</button><button class="btn btn-primary" id="registerBtn" type="submit" hidden>Radicar PQRS</button></div></form><div id="registerAlert" class="alert" hidden role="status"></div></div></div>
+  </section>
+  <section class="dashboard-view" id="dashboardView" hidden>
+    <aside class="dashboard-sidebar">
+      <button class="dashboard-brand" data-go="home" type="button" aria-label="Volver al inicio"><svg class="brand-logo" viewBox="0 0 42 42" aria-hidden="true"><path d="M10 6h10v11H10zM22 15h10v10H22zM10 27h10v9H10z" fill="#75acf1"/><path d="M23 5h9v8h-9zM22 27h10v9H22z" fill="white"/></svg><span><strong>PQRS</strong><small>Sistema de Gestión</small></span></button>
+      <div class="dashboard-user"><span id="dashboardAvatar" class="avatar-circle">U</span><div><b id="sidebarName">Usuario</b><small id="sidebarRole">Empleado</small></div></div>
+      <nav>
+        <button class="active" type="button"><svg class="nav-icon" viewBox="0 0 24 24"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9a1 1 0 0 0 1 1h3v-6h4v6h3a1 1 0 0 0 1-1v-9"/></svg><span>Inicio</span></button>
+        <button type="button"><svg class="nav-icon" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="1.5"/><path d="M9 3v2h6V3M9 9h6M9 13h6M9 17h4"/></svg><span>PQRS asignadas</span></button>
+        <button type="button"><svg class="nav-icon" viewBox="0 0 24 24"><path d="m16.5 4.5 3 3L8 19l-4 1 1-4Z"/></svg><span>Responder PQRS</span></button>
+        <button type="button"><svg class="nav-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Solicitar prórroga</span></button>
+        <button type="button"><svg class="nav-icon" viewBox="0 0 24 24"><path d="M4 18 10 8l4 5 6-9"/><path d="M15 4h5v5"/></svg><span>Escalar caso</span></button>
+        <button type="button"><svg class="nav-icon" viewBox="0 0 24 24"><path d="M4 4v6h6"/><path d="M4.5 13a8 8 0 1 0 2-8.5L4 8"/></svg><span>Historial</span></button>
+        <button id="sidebarNotifications" type="button"><svg class="nav-icon" viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5h-15S6 13 6 9Z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg><span>Notificaciones</span><i id="sidebarNotificationCount" hidden>0</i></button>
+        <button type="button"><svg class="nav-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg><span>Perfil</span></button>
+      </nav>
+      <button id="logoutButton" class="logout-button" type="button"><svg class="nav-icon" viewBox="0 0 24 24"><path d="M9 4H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h3"/><path d="M13 16l4-4-4-4"/><path d="M17 12H8"/></svg><span>Cerrar sesión</span></button>
+    </aside>
+    <main class="dashboard-main">
+      <header class="dashboard-header">
+        <div><h1 id="dashboardGreeting">Bienvenido, usuario</h1><p>Aquí puedes gestionar las PQRS asignadas.</p></div>
+        <div class="dashboard-header-actions">
+          <button id="headerNotifications" type="button" aria-label="Notificaciones"><svg class="bell-icon" viewBox="0 0 24 24"><path d="M6 9a6 6 0 1 1 12 0c0 4 1.5 5.5 1.5 5.5h-15S6 13 6 9Z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg><i id="headerNotificationCount" hidden>0</i></button>
+          <span id="dashboardAvatarTop" class="avatar-circle">U</span>
+        </div>
+      </header>
+      <section class="metrics" aria-label="Resumen de PQRS">
+        <article class="metric blue"><b id="metricAssigned">0</b><span>PQRS asignadas</span></article>
+        <article class="metric yellow"><b id="metricProgress">0</b><span>En proceso</span></article>
+        <article class="metric red"><b id="metricDue">0</b><span>Próximas a vencer</span></article>
+        <article class="metric green"><b id="metricAnswered">0</b><span>Respondidas</span></article>
+      </section>
+      <section class="assigned-section">
+        <div class="assigned-heading"><h2>Mis PQRS asignadas</h2><button type="button" id="refreshDashboard">Ver todas</button></div>
+        <div class="dashboard-table-wrap">
+          <table>
+            <thead><tr><th>Radicado</th><th>Tipo</th><th>Asunto</th><th>Fecha radicación</th><th>Estado</th><th>Días restantes</th><th>Acciones</th></tr></thead>
+            <tbody id="dashboardRows"><tr><td colspan="7" class="table-loading">Cargando solicitudes asignadas…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="assigned-section my-requests-section">
+        <div class="assigned-heading"><h2>Mis solicitudes</h2><button type="button" id="refreshMyRequests">Actualizar</button></div>
+        <div class="dashboard-table-wrap">
+          <table>
+            <thead><tr><th>Radicado</th><th>Tipo</th><th>Asunto</th><th>Fecha radicación</th><th>Estado</th><th>Respuesta</th></tr></thead>
+            <tbody id="myRequestsRows"><tr><td colspan="6" class="table-loading">Cargando tus solicitudes…</td></tr></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </section>
+  <footer id="contacto"><div class="container"><span>PQRS · Sistema de Gestión</span><span id="apiStatusChip" class="api-status">Conectando al servicio…</span></div></footer>
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

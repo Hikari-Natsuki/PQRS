@@ -1,0 +1,118 @@
+[
+  {
+    "ContainingType": "PQRSUsuario.Developer.Controller.PQRSController",
+    "Method": "AsignarPQRS",
+    "RelativePath": "api/PQRS/AsignarPQRS/{pqrsId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pqrsId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "pqrsAsig",
+        "Type": "PQRSUsuario.Developer.DTO.PQRS.PQRSAsignarDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PQRSUsuario.Developer.Controller.PQRSController",
+    "Method": "ConsultarPQRS",
+    "RelativePath": "api/PQRS/ConsultarPQRS/{codigoRadicado}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "codigoRadicado",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PQRSUsuario.Developer.Controller.PQRSController",
+    "Method": "ObtenerPQRSFuncionario",
+    "RelativePath": "api/PQRS/ObtenerPQRSFuncionario/{funcionarioId}/{estado}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "funcionarioId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "estado",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PQRSUsuario.Developer.Controller.PQRSController",
+    "Method": "RegistrarPQRS",
+    "RelativePath": "api/PQRS/RegistrarPQRS",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pqrs",
+        "Type": "PQRSUsuario.Developer.DTO.PQRS.PQRSRegistroDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PQRSUsuario.Developer.Controller.PQRSController",
+    "Method": "ResponderPQRS",
+    "RelativePath": "api/PQRS/ResponderPQRS/{pqrsId}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pqrsResponder",
+        "Type": "PQRSUsuario.Developer.DTO.PQRS.PQRSResponderDTO",
+        "IsRequired": true
+      },
+      {
+        "Name": "pqrsId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PQRSUsuario.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[PQRSUsuario.WeatherForecast, PQRSUsuario, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]
