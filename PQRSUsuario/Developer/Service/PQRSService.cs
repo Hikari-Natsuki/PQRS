@@ -54,6 +54,13 @@ namespace PQRSUsuario.Developer.Service
             // Generar código de radicado
             string codigoRadicado = await GenerarCodigo();
 
+            // Traer los dias festivos
+            List<DateTime> festivos = await _pqrsRepository.ObtenerFestivos();
+
+            // Calcular la fecha de vencimiento
+            DateTime fechaVencimiento = CalcularFechaVencimiento(DateTime.UtcNow, 15, festivos);
+
+
             // Crear nueva instancia del PQRS
             PQRS pqrs = new PQRS(
                 pqrsRegistro.SolicitanteId,
@@ -67,7 +74,7 @@ namespace PQRSUsuario.Developer.Service
                 pqrsRegistro.Descripcion,
                 DateTime.UtcNow, // FechaRadicacion,
                 15, // DiasHabiles,
-                DateTime.UtcNow.AddDays(15), // FechaVencimiento,
+                fechaVencimiento, // FechaVencimiento,
                 null, // FechaCierre,
                 0, // NivelInstancia,
                 null
@@ -192,7 +199,7 @@ namespace PQRSUsuario.Developer.Service
             }
         }
 
-        public async Task<PQRSDTO> ResponderDTO(int PQRSId, PQRSResponderDTO pqrsResponder)
+        public async Task<PQRSDTO> Responder(int PQRSId, PQRSResponderDTO pqrsResponder)
         {
             // Validar datos de entrada
             if (PQRSId <= 0)
@@ -205,13 +212,43 @@ namespace PQRSUsuario.Developer.Service
             }
             try
             {                                                                                                                                                                           
-                var resultado = await _pqrsRepository.ResponderDTO(PQRSId, pqrsResponder);
+                var resultado = await _pqrsRepository.Responder(PQRSId, pqrsResponder);
                 return resultado;
             }
             catch (Exception ex)
             {
                 throw new Exception("Error al responder el PQRS: " + ex.Message);
             }
+        }
+
+        // Calendario
+        public DateTime CalcularFechaVencimiento(DateTime fechaRadicacion, int diasHabiles, List<DateTime> festivos)
+        {
+            DateTime fechaActual = fechaRadicacion.Date;
+            int contadorDias = diasHabiles;
+
+            while (contadorDias > 0)
+            {
+                fechaActual = fechaActual.AddDays(1);
+
+                // Ignorar sábados y domingos
+                if (fechaActual.DayOfWeek == DayOfWeek.Saturday || fechaActual.DayOfWeek == DayOfWeek.Sunday)
+                {
+                    continue;
+                }
+
+                DateTime fechaActualDT = fechaActual;
+
+                // Ignorar días festivos
+                if (festivos.Contains(fechaActualDT))
+                {
+                    continue;
+                }
+
+                contadorDias--;
+            }
+
+            return DateTime.SpecifyKind(fechaActual, DateTimeKind.Utc);
         }
     }
 }

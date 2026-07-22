@@ -176,7 +176,7 @@ namespace PQRSUsuario.Developer.Repository
             return await result.ToListAsync();
         }
 
-        public async Task<PQRSDTO> ResponderDTO(int PQRSId, PQRSResponderDTO pqrsResponder)
+        public async Task<PQRSDTO> Responder(int PQRSId, PQRSResponderDTO pqrsResponder)
         {
             await _context.PQRSdb
                 .Where(p => p.PqrsId == PQRSId)
@@ -218,6 +218,15 @@ namespace PQRSUsuario.Developer.Repository
                                 }).FirstOrDefaultAsync();
 
             return result;
+        }
+
+        // Calendario
+        public async Task<List<DateTime>> ObtenerFestivos()
+        {
+            return await _context.CalendarioDB
+                .Where(c => c.Festivo == true)
+                .Select(c => c.Fecha.ToDateTime(TimeOnly.MinValue))
+                .ToListAsync();
         }
     }
 }

@@ -3,36 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\controller\\pqrscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\controller\\pqrscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\pqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\pqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\service\\pqrsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\service\\pqrsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\pqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\pqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\interface\\ipqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\interface\\ipqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\dependenciarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\dependenciarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\model\\pqrs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\model\\pqrs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\interface\\itipopqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\interface\\itipopqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\model\\calendario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\model\\calendario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\ciudadusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\ciudadusrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\interface\\ifuncionarioresponsable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\interface\\ifuncionarioresponsable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\controller\\pqrscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\controller\\pqrscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\interface\\itipopqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\interface\\itipopqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\dependenciarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\dependenciarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\interface\\ifuncionarioresponsable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\repository\\interface\\ifuncionarioresponsable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\repository\\tipopqrsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,10 +67,6 @@
       "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\dto\\pqrs\\pqrsrespondidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\model\\pqrs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\model\\pqrs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\model\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\model\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -77,10 +85,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\dto\\pqrs\\pqrsregistrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\dto\\pqrs\\pqrsregistrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|solutionrelative:pqrsusuario\\developer\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0D965FBB-D59D-4EF5-93FC-B0742E849D19}|PQRSUsuario\\PQRSUsuario.csproj|c:\\users\\migpl\\downloads\\censa\\pqrsusuario\\pqrsusuario\\developer\\model\\dependencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -118,69 +122,43 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IPQRSRepository.cs",
-              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
-              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
-              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
-              "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T19:08:07.582Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "IFuncionarioResponsable.cs",
-              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
-              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
-              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
-              "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Title": "Calendario.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\Calendario.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\Calendario.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\Calendario.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Model\\Calendario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T14:48:58.304Z",
+              "WhenOpened": "2026-07-22T00:24:46.053Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "CiudadUsRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\CiudadUsRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\CiudadUsRepository.cs",
               "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\CiudadUsRepository.cs",
               "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\CiudadUsRepository.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBIAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBIAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-12T20:58:41.361Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "DependenciaRepository.cs",
-              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
-              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
-              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
-              "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-15T15:18:29.665Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "PQRSRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\PQRSRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\PQRSRepository.cs",
               "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\PQRSRepository.cs",
               "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\PQRSRepository.cs",
-              "ViewState": "AgIAAE8AAAAAAAAAAAAawHkAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-12T19:07:46.891Z",
               "EditorCaption": ""
@@ -193,27 +171,40 @@
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Service\\PQRSService.cs",
               "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Service\\PQRSService.cs",
               "RelativeToolTip": "PQRSUsuario\\Developer\\Service\\PQRSService.cs",
-              "ViewState": "AgIAAHsAAAAAAAAAAAAawI0AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAowNMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-12T19:28:52.134Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PQRSController.cs",
-              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
-              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
-              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
-              "RelativeToolTip": "PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
-              "ViewState": "AgIAAFoAAAAAAAAAAAAawEgAAABBAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "PQRS.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\PQRS.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\PQRS.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\PQRS.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Model\\PQRS.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAvwBcAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-14T16:27:03.043Z",
+              "WhenOpened": "2026-07-12T18:52:20.193Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T19:03:50.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "ITipoPQRSRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\ITipoPQRSRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\ITipoPQRSRepository.cs",
@@ -226,7 +217,57 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPQRSRepository.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\Interface\\IPQRSRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T19:08:07.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "PQRSController.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Controller\\PQRSController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T16:27:03.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DependenciaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\DependenciaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T15:18:29.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IFuncionarioResponsable.cs",
+              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
+              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
+              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
+              "RelativeToolTip": "PQRSUsuario\\Developer\\Repository\\Interface\\IFuncionarioResponsable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T14:48:58.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "TipoPQRSRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\TipoPQRSRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\TipoPQRSRepository.cs",
@@ -238,7 +279,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "PQRSRespondidoDTO.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSRespondidoDTO.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSRespondidoDTO.cs",
@@ -250,7 +291,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 12,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\appsettings.json",
               "RelativeDocumentMoniker": "PQRSUsuario\\appsettings.json",
@@ -262,7 +303,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "PQRSDTO.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSDTO.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSDTO.cs",
@@ -274,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "PQRSResponderDTO.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSResponderDTO.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSResponderDTO.cs",
@@ -286,7 +327,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 16,
               "Title": "Estado.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\Estado.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\Estado.cs",
@@ -298,19 +339,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "PQRS.cs",
-              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\PQRS.cs",
-              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\PQRS.cs",
-              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\PQRS.cs",
-              "RelativeToolTip": "PQRSUsuario\\Developer\\Model\\PQRS.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAYwFMAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T18:52:20.193Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "TipoPQRS.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\TipoPQRS.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\TipoPQRS.cs",
@@ -322,7 +351,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "ResultadoTipoPQRS.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\DTO\\TipoPQRS\\ResultadoTipoPQRS.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\DTO\\TipoPQRS\\ResultadoTipoPQRS.cs",
@@ -334,7 +363,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "PQRSAsignarDTO.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSAsignarDTO.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSAsignarDTO.cs",
@@ -346,7 +375,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "PQRSRegistroDTO.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSRegistroDTO.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\DTO\\PQRS\\PQRSRegistroDTO.cs",
@@ -358,19 +387,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "PQRSUsuario\\Developer\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-12T19:03:50.492Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Dependencia.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\Dependencia.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\Dependencia.cs",
@@ -382,7 +399,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\Usuario.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\Usuario.cs",
@@ -394,7 +411,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Program.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Program.cs",
@@ -406,7 +423,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "IDependenciaRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\IDependenciaRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\IDependenciaRepository.cs",
@@ -418,7 +435,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "FuncionarioReponsableRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\FuncionarioReponsableRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\FuncionarioReponsableRepository.cs",
@@ -430,7 +447,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "Ciudad.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Model\\Ciudad.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Model\\Ciudad.cs",
@@ -442,7 +459,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "ICiudadUsRepository.cs",
               "DocumentMoniker": "C:\\Users\\migpl\\Downloads\\CENSA\\PQRSUsuario\\PQRSUsuario\\Developer\\Repository\\Interface\\ICiudadUsRepository.cs",
               "RelativeDocumentMoniker": "PQRSUsuario\\Developer\\Repository\\Interface\\ICiudadUsRepository.cs",

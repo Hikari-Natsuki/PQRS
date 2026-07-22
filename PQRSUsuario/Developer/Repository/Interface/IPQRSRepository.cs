@@ -19,6 +19,9 @@ namespace PQRSUsuario.Developer.Repository.Interface
         // Empleados
         Task<List<PQRSDTO>> ObtenerPQRSFuncionario(int funcionarioResponsableId, string estado);
 
-        Task<PQRSDTO> ResponderDTO(int PQRSId, PQRSResponderDTO pqrsResponder);
+        Task<PQRSDTO> Responder(int PQRSId, PQRSResponderDTO pqrsResponder);
+
+        // Calendario
+        Task<List<DateTime>> ObtenerFestivos();
     }
 }

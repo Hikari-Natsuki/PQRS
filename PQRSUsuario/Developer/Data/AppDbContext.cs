@@ -13,5 +13,6 @@ namespace PQRSUsuario.Developer.Data
         public DbSet<Usuario> FuncionarioResponsableDB => Set<Usuario>();
         public DbSet<Dependencia> DependenciaDB => Set<Dependencia>();
         public DbSet<Estado> EstadoDB => Set<Estado>();
+        public DbSet<Calendario> CalendarioDB => Set<Calendario>();
     }
 }

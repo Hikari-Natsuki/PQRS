@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PQRSUsuario")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fbad609cc1df614f9652f7bb648735f103c91a05")]
 [assembly: System.Reflection.AssemblyProductAttribute("PQRSUsuario")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PQRSUsuario")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
